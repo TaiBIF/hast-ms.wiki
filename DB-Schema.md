@@ -12,7 +12,65 @@
 - countryoOld [DEPRICATED]
 - dataCategory: （資料已完成建檔﹐不可再進行修改。 / 對照過採集簿，隨同人員與交換單位是正確的。 / 他館交換資料）
 - division： （蕨類植物門 / 種子植物門）
-- DNA: (Voucher for DNA extraction / Voucher specimen / Voucher for DNA sequencing)
+- DNA: (Voucher for DNA extraction, Voucher specimen, Voucher for DNA sequencing)
 - dtproperties: (empty)
 - duplications: 複份 [可以對應 SN, dupID]
+- exchangeBatch
+- exchangeDept
+- exchangeDetail
+- exchangeFromDetail
+- exchangeTo
+- flower: (開花初期, 盛花期, 開花未期, 營養期, 花苞, 花期)
+- flowerColor
+- fruitColor
+- fruits
+- habitat: (林內/岩石上...)
+- **hast**: SN, [主要紀錄] | 筆數: 133614 (2019.03.14)
+- hast_m [DEPRICATED] 最後更新: 2009.06.26
+- hsiangTown: [鄉鎮市]
+- hsienCity: [縣市]
+- humidity
+- imageCategory
+- imageLost
+- imageHast
+- imagesOld
+- imageSourceFormat
+- institution [各標本館]
+- lifeForm: (木質藤本, 草質藤本...)
+- light: (無遮蔭/稍遮蔭)
+- List: 檔名 !!這是什麼??
+- listno: F1 !!又是什麼??
+- locality: [地點] (竹子湖, 加羅湖...)
+- nation [國家] 筆數: 11 ??用在哪裡
+- nationalPark: [國家公園, 保留區, 森林遊樂...]
+- naturalness: (干擾,嚴重干擾...)
+- nowUser
+- order [目]
+- person: [所有人名: 採集,鑑定,照片]
+- personType
+- phenology: [跟 flower 一樣]
+- plantStatus (良好,蟲蛀,損毀,遺失)
+- projectName
+- province (xx州, 省, 縣, 特別行政區)
+- refresh [UNKNOWN] (P_D_ACAN000001A,...)
+- sampling: [UNKNOWN] institution, nameC/E.
+- samplingDetail: samplingID, speciemenOrderNum
+- section: sectionE (Alicida, Apterobegonia...)
+- speciemens: dupID, speciemenOrderNum
+- specImgFile: [UNKNOWN]
+- storedSite: (複份標本室 - 1, 複份標本室（蕨類）, 標本館（1F 雙子棄）,標本館（2F 單子葉),標本館（1F蕨類）)
+- SwitchboardCheckup [UNKNOWN]
+- SwitchboardItemsHAST[UNKNOWN]
+- tbMonth [月份簡寫]
+- topography (山峰, 稜線...)
+- trophic (寄生, 半寄生...)
+- trophicData: SN, hostSpeciesID, hostGenusID...
+- typeCategory: (HOLOTYPE,ISOTYPE,PARATYPE)
+- typeSpecimen: [模式標本] (speciemenOrderNum, typeCateID, note, reference, literaryLink...)
+- userAuth [帳密 -> plant text]
+- veget: typeC, vegetationTypeC(包籜矢竹原, 芒草原, 草生植群... )
+- verification [鑑定] SN, SpeciesID, genusID, familyID | 筆數: 154212 (2019.03.14)
+- verification_m [DEPRICATED] (2009.06.12)
+
+## views
 
