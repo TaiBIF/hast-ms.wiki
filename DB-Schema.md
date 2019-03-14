@@ -1,10 +1,12 @@
-# tables
+# duo
+
+## tables
 
 - abundance: 常不常見
 - area: (只有一筆, ariaID:1: nationalPark)
 - areaSpeciesList: areaID, speciesID, projectID
 - attribute: (栽培/歸化/疑問種, 異名或誤用名)
-- checkup: CKSN... [掃條碼用?]
+- checkup: CKSN... [掃條碼用?] | 筆數: 88815 (2017.02.02)
 - class: (蕨類/裸子植物, 雙/單子葉)
 - classHast: 綱
 - classX (同 class?)
@@ -74,3 +76,16 @@
 
 ## views
 
+- vwAcHastDetail: [似乎包含所有資料(join 好的), 詳細地點： additionalDescX] SN, specimenOrderNum, dupId, additionalDesc, additionalDescE, localityX, additionalDescX
+- vwAcHastVerificationLast
+- vwAcHastVerificationLastSimple [DEPRICATED] (只有 100 筆)
+- vwAcVerificationNoMax [存最大值 (最大只有 2)] | 筆數: 132885 (2019.03.14)
+- vwAnnotationList [訂正] 訂正序, 訂正日期, 訂正者, 科, 屬, 學名 | 筆數: 15050
+- vwCheckup: CKSN... | 筆數: 88815 (2019.03.14)
+- 
+
+# 問題
+
+- 詳細地點： vwAcHastDetail.additionalDescX, vwAcHastDetail.localityX 
+大部分 additionalDescX 比 localityX 詳細, 但是有些 localityX 有填, 反而 additionalDescX 沒有 (SN:238028)
+TODO 找一筆來對
