@@ -14,7 +14,7 @@
 - division： （蕨類植物門 / 種子植物門）
 - DNA: (Voucher for DNA extraction, Voucher specimen, Voucher for DNA sequencing)
 - dtproperties: (empty)
-- duplications: 複份 [可以對應 SN, dupID]
+- **duplications**: 複份 [可以對應 SN, dupID]
 - exchangeBatch
 - exchangeDept
 - exchangeDetail
@@ -69,7 +69,7 @@
 - typeSpecimen: [模式標本] (speciemenOrderNum, typeCateID, note, reference, literaryLink...)
 - userAuth [帳密 -> plant text]
 - veget: typeC, vegetationTypeC(包籜矢竹原, 芒草原, 草生植群... )
-- verification [鑑定] SN, SpeciesID, genusID, familyID | 筆數: 154212 (2019.03.14)
+- **verification** [鑑定] SN, SpeciesID, genusID, familyID | 筆數: 154212 (2019.03.14)
 - verification_m [DEPRICATED] (2009.06.12)
 
 ## views
