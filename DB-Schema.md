@@ -1,4 +1,4 @@
-# duo
+# dbo
 
 ## tables
 
@@ -76,7 +76,7 @@
 
 ## views
 
-- vwAcHastDetail: [似乎包含所有資料(join 好的), 詳細地點： additionalDescX] SN, specimenOrderNum, dupId, additionalDesc, additionalDescE, localityX, additionalDescX
+- vwAcHastDetail: [似乎包含所有資料(join 好的), 詳細地點： additionalDescX] SN, specimenOrderNum, dupId, additionalDesc, additionalDescE, localityX, additionalDescX | 筆數: 
 - vwAcHastVerificationLast
 - vwAcHastVerificationLastSimple [DEPRICATED] (只有 100 筆)
 - vwAcVerificationNoMax [存最大值 (最大只有 2)] | 筆數: 132885 (2019.03.14)
