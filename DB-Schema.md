@@ -87,7 +87,7 @@
 - vwFamily: [科] 筆數: 484
 - vwGenus: | 筆數: 18643
 - vwHast | 筆數:  133614(2019.03.14)
-- **vwHastDetail** 名字, 地點, | 筆數: 154941 (2019.03.14)
+- **vwHastDetail** [最多!] 名字, 地點, | 筆數: 154941 (2019.03.14)
 - vwHastDupVerification
 - vwHastDupVerificationLast
 - vwHastVerification
