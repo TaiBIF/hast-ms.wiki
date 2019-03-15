@@ -55,7 +55,7 @@
 - projectName
 - province (xx州, 省, 縣, 特別行政區)
 - refresh [UNKNOWN] (P_D_ACAN000001A,...)
-- sampling: [UNKNOWN] institution, nameC/E.
+- sampling: [UNKNOWN] institution, nameC/E. | 筆數: 90
 - samplingDetail: samplingID, speciemenOrderNum
 - section: sectionE (Alicida, Apterobegonia...)
 - speciemens: dupID, speciemenOrderNum
@@ -71,7 +71,7 @@
 - typeSpecimen: [模式標本] (speciemenOrderNum, typeCateID, note, reference, literaryLink...)
 - userAuth [帳密 -> plant text]
 - veget: typeC, vegetationTypeC(包籜矢竹原, 芒草原, 草生植群... )
-- **verification** [鑑定] SN, SpeciesID, genusID, familyID | 筆數: 154212 (2019.03.14)
+- **verification** [鑑定] SN, SpeciesID, genusID, familyID, creationDate | 筆數: 154212 (2019.03.14)
 - verification_m [DEPRICATED] (2009.06.12)
 
 ## views
@@ -82,10 +82,34 @@
 - vwAcVerificationNoMax [存最大值 (最大只有 2)] | 筆數: 132885 (2019.03.14)
 - vwAnnotationList [訂正] 訂正序, 訂正日期, 訂正者, 科, 屬, 學名 | 筆數: 15050
 - vwCheckup: CKSN... | 筆數: 88815 (2019.03.14)
-- 
+- vwExchangeBatch |筆數: 230
+- vwExchangeFromBatch 空的
+- vwFamily: [科] 筆數: 484
+- vwGenus: | 筆數: 18643
+- vwHast | 筆數:  133614(2019.03.14)
+- **vwHastDetail** 名字, 地點, | 筆數: 154941 (2019.03.14)
+- vwHastDupVerification
+- vwHastDupVerificationLast
+- vwHastVerification
+- vwImageDetail
+- vwIndependentCollectorNum
+- vwLocalityAll: [國家公園/保護區... 中英文全名]
+- vwPersonName: [人名, 縮寫, 中英文對照] | 筆數: 1078
+- vwPrintPeng: [一堆 SN]
+- vwSamplingDetail: samplingID, HAST_no | 筆數: 90
+- vwSNOfIndependentCollectNum
+- vwSpecies: | 筆數: 20266
+- vwSpeciesDetail: 多了 reference & referenceLink
+- vwTypeDetail [模式標本]
+- vwTypeVerification (typeSpeciemenNum, verificitionNo)
+- vwVerification | 筆數: 21677 (最後一筆: 2018.05.30)
+- vwVerificationLast | 筆數: 133796
+- vwVerificationLastNo | 筆數: 132885
+- vwVerificationOriginal | 筆數: 132535
 
 # 問題
 
 - 詳細地點： vwAcHastDetail.additionalDescX, vwAcHastDetail.localityX 
 大部分 additionalDescX 比 localityX 詳細, 但是有些 localityX 有填, 反而 additionalDescX 沒有 (SN:238028)
 TODO 找一筆來對
+- verification (last, lastNo, Origin 的不同)
