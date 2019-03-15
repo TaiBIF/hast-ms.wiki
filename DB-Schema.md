@@ -88,7 +88,7 @@
 - vwGenus: | 筆數: 18643
 - vwHast | 筆數:  133614(2019.03.14)
 - **vwHastDetail** [最多!] 名字, 地點, | 筆數: 154941 (2019.03.14)
-- vwHastDupVerification
+- vwHastDupVerification | 筆數: 160863 (最後更新: 2019.03.13)
 - vwHastDupVerificationLast
 - vwHastVerification
 - vwImageDetail
