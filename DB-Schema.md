@@ -16,7 +16,7 @@
 - division： （蕨類植物門 / 種子植物門）
 - DNA: (Voucher for DNA extraction, Voucher specimen, Voucher for DNA sequencing)
 - dtproperties: (empty)
-- **duplications**: 複份 [可以對應 SN, dupID]
+- **duplications**: 複份 [可以對應 SN, dupID, dupNo, sexChar, addChar] ex: SN 70879 | 筆數: 132547
 - exchangeBatch
 - exchangeDept
 - exchangeDetail
