@@ -89,8 +89,8 @@
 - vwHast | 筆數:  133614(2019.03.14)
 - **vwHastDetail** [最多!] 名字, 地點, | 筆數: 154941 (2019.03.14)
 - **vwHastDupVerification** | 筆數: 160863 (最後更新: 2019.03.13)
-- vwHastDupVerificationLast
-- vwHastVerification
+- vwHastDupVerificationLast |筆數: 138467
+- vwHastVerificationLast | 筆數: 133614
 - vwImageDetail
 - vwIndependentCollectorNum
 - vwLocalityAll: [國家公園/保護區... 中英文全名]
