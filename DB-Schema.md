@@ -58,7 +58,7 @@
 - sampling: [UNKNOWN] institution, nameC/E. | 筆數: 90
 - samplingDetail: samplingID, speciemenOrderNum
 - section: sectionE (Alicida, Apterobegonia...)
-- speciemens: dupID, speciemenOrderNum
+- speciemens: dupID, speciemenOrderNum | 筆數: 123483
 - specImgFile: [UNKNOWN]
 - storedSite: (複份標本室 - 1, 複份標本室（蕨類）, 標本館（1F 雙子棄）,標本館（2F 單子葉),標本館（1F蕨類）)
 - SwitchboardCheckup [UNKNOWN]
